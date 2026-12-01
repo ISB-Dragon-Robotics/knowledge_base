@@ -18,5 +18,5 @@ As of the 2026–2027 season, the club has two sections: competitive and causal.
 
 Applicants to the competitive section must take a test on VEX robotics, including the current season’s rules. They must also submit a short video or an equivalent portfolio submission that demonstrates skills relevant to their chosen role, such as programming, design, or building.
 
-
+As of the 2026-2027 season, HS robotics is now classified as an activity rather than a club. As a result, this GitBook uses a mix of "program," "club," and, "activity," to refer to what we colloquially call the club.
 
