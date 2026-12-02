@@ -9,7 +9,7 @@
   * [Club Advisors/Coaches](about-us/hs-robotics/faculty-supervisors.md)
   * [Club History](about-us/hs-robotics/history.md)
   * [HS Executive Team](about-us/hs-robotics/hs-executive-team.md)
-  * [Bobo & Co. (86832A)](about-us/hs-robotics/86832a.md)
+  * [Elevator Elevator (86832A)](about-us/hs-robotics/86832a.md)
   * [Elevator Elevator (86832B)](about-us/hs-robotics/86832b.md)
   * [Unemployed (86832C)](about-us/hs-robotics/86832c.md)
   * [Samuel (86832D)](about-us/hs-robotics/86832d.md)
