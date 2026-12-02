@@ -10,7 +10,7 @@
   * [Club History](about-us/hs-robotics/history.md)
   * [HS Executive Team](about-us/hs-robotics/hs-executive-team.md)
   * [Elevator Elevator (86832A)](about-us/hs-robotics/86832a.md)
-  * [Elevator Elevator (86832B)](about-us/hs-robotics/86832b.md)
+  * [Wait Look Wait (86832B)](about-us/hs-robotics/86832b.md)
   * [Unemployed (86832C)](about-us/hs-robotics/86832c.md)
   * [Samuel (86832D)](about-us/hs-robotics/86832d.md)
   * [Cognitio (86832W)](about-us/hs-robotics/cognitio-86832w.md)
