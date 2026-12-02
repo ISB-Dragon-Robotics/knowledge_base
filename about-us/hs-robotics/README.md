@@ -1,5 +1,5 @@
 ---
-description: Page by Samuel Yao (ISB)
+description: Page by Samuel Yao and Finn Clayton
 cover: ../../.gitbook/assets/IMG_2736.JPG
 coverY: 0
 ---
