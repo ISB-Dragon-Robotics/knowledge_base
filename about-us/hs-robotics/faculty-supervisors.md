@@ -1,5 +1,5 @@
 ---
-description: Page by Samuel Yao and Eddie Xu (ISB)
+description: Page by Samuel Yao, Eddie Xu, and Finn Clayton
 ---
 
 # Club Advisors/Coaches
