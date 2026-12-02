@@ -10,7 +10,7 @@ The Club Advisors/Coaches of the ISB HS Robotics Club oversee the administration
 
 For the 2025-2026 school year, the Club Advisors of the ISB HS Robotics Club are:
 
-* Amanda Chang, Team Captain Manager - HS Physics & Science Teacher
+* Amanda Chang, Casual Section Manager - HS Physics & Science Teacher
 * Piotr Firlus, Fabrication Expert - MS/HS Design Technician
 * Daryl Harkin, Head Coach - HS Computer Science Teacher
 
