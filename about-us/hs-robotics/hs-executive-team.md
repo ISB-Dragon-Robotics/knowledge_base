@@ -1,12 +1,14 @@
 ---
-description: Page by Samuel Yao (ISB) and George Xu (ISB)
+description: Page by Samuel Yao, George Xu, and Finn Clayton
 cover: ../../.gitbook/assets/Robotics (2) (1).jpg
 coverY: 0
 ---
 
-# HS Executive Team
+# HS Executive Team (Archived)
 
-The ISB High School Robotics Executive Team, referred to commonly as the "Execs" are the student officers of the ISB HS Robotics Club.
+As of the 2026-2027 season, ISB HS Robotics student leadership now exists in the form of a single Student Director rather than an Executive Team. Hence, the information below no longer represents the current state of the club, instead serving as a preservation of the club's history.
+
+The ISB High School Robotics Executive Team, commonly referred to as the "Execs" are the student officers of the ISB HS Robotics Club.
 
 ## Roles in the HS Executive Team
 
