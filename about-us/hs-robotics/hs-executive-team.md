@@ -25,6 +25,12 @@ As of 2024, the HS Executive Team consists of 8 _de jure_ positions with some le
 
 The respective powers and responsibilities of each executive in the team are outlined in the ISB Robotics Club Constitution. Within the competition season, executives are typically focused on their individual teams. During the off-season, currently defined as after between the end of the last competition of the academic year and the release of new game instructions, executives focus more on education and management roles.
 
+
+
+## Past HS Executive Team Members
+
+The ISB Robotics Club would like to acknowledge the contributions of previous HS Executive Teams throughout the history of the ISB HS Robotics Club, including:
+
 ## 2025-2026 HS Executive Team
 
 The HS Executive Team for the 2025-2026 school year are:
@@ -37,10 +43,6 @@ The HS Executive Team for the 2025-2026 school year are:
 * Lead Engineer: William Pan
 * _MS Robotics Coordinator: (Vacant)_
 * _Public Relations/Communications Exec. (Vacant)_
-
-## Past HS Executive Team Members
-
-The ISB Robotics Club would like to acknowledge the contributions of previous HS Executive Teams throughout the history of the ISB HS Robotics Club, including:
 
 ### 2025-2026
 
