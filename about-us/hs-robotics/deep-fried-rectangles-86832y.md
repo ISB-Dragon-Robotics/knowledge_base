@@ -10,8 +10,8 @@ description: Page by Samuel Yao (ISB)
 
 ### 2025-2026 Push Back (Team name: deep fried rectangles):
 
-* Tairan Xu (Team Captain)
+* Silas Wang (Team Captain)
+* Tairan Xu
 * Kevin Li
 * Noah Hui
-* Silas Wang
 * Arthur Li
