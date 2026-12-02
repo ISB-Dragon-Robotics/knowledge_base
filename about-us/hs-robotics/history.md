@@ -1,5 +1,5 @@
 ---
-description: Page by Samuel Yao, Patrick Young, and Eddie Xu (ISB)
+description: Page by Samuel Yao, Patrick Young, Eddie Xu, and Finn Clayton
 cover: ../../.gitbook/assets/Robotics (2).jpg
 coverY: 0
 ---
